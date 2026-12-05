@@ -4,5 +4,3 @@ build/
 xcuserdata/
 tools/.bin/
 tools/local.env
-Keyfall/Resources/Bundled/*
-!Keyfall/Resources/Bundled/.gitkeep
